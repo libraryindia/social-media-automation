@@ -1,44 +1,44 @@
 <!DOCTYPE html>
-<html lang="hi" data-theme="dark">
+<html lang="hi" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0b1120" />
+  <meta name="theme-color" content="#0a0a0a" />
   <title>SocialPilot — Automation Dashboard</title>
   <style>
     :root {
-      --bg: #070b14;
-      --bg-glow: rgba(56, 189, 248, 0.12);
-      --bg-glow-2: rgba(99, 102, 241, 0.14);
-      --panel: #0f172a;
-      --panel2: #152038;
-      --line: #23324d;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-strong: #6366f1;
-      --accent2: #22d3ee;
-      --red: #f43f5e;
-      --yellow: #f59e0b;
-      --green: #10b981;
+      --bg: #0a0a0a;
+      --bg-glow: rgba(249, 115, 22, 0.16);
+      --bg-glow-2: rgba(22, 163, 74, 0.16);
+      --panel: #141414;
+      --panel2: #1c1c1c;
+      --line: #2a2a2a;
+      --text: #ffffff;
+      --muted: #a3a3a3;
+      --accent: #f97316;
+      --accent-strong: #16a34a;
+      --accent2: #22c55e;
+      --red: #ef4444;
+      --yellow: #f97316;
+      --green: #22c55e;
       --radius: 16px;
-      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
       font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
     [data-theme="light"] {
-      --bg: #f1f5f9;
-      --bg-glow: rgba(14, 165, 233, 0.12);
-      --bg-glow-2: rgba(99, 102, 241, 0.08);
+      --bg: #f8f9fa;
+      --bg-glow: rgba(249, 115, 22, 0.12);
+      --bg-glow-2: rgba(22, 163, 74, 0.12);
       --panel: #ffffff;
-      --panel2: #f8fafc;
-      --line: #e2e8f0;
-      --text: #0f172a;
-      --muted: #64748b;
-      --accent: #0284c7;
-      --accent-strong: #4f46e5;
-      --accent2: #0891b2;
-      --shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+      --panel2: #f4f4f5;
+      --line: #e4e4e7;
+      --text: #0a0a0a;
+      --muted: #52525b;
+      --accent: #ea580c;
+      --accent-strong: #16a34a;
+      --accent2: #15803d;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
     }
 
     * { box-sizing: border-box; }
@@ -76,9 +76,9 @@
     }
     .brand-mark {
       width: 38px; height: 38px; border-radius: 12px;
-      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      background: linear-gradient(135deg, #f97316, #16a34a);
       display: grid; place-items: center;
-      box-shadow: 0 8px 22px rgba(56, 189, 248, 0.35);
+      box-shadow: 0 8px 22px rgba(249, 115, 22, 0.35);
     }
     .brand-mark svg { width: 20px; height: 20px; }
 
@@ -94,7 +94,7 @@
       font-size: 13px; font-weight: 600; transition: all 0.15s ease;
     }
     .nav button:hover, .nav button.active {
-      background: rgba(56, 189, 248, 0.14);
+      background: rgba(249, 115, 22, 0.14);
       color: var(--text);
     }
     .nav button.active {
@@ -105,7 +105,7 @@
 
     .side-bottom { margin-top: auto; padding-top: 14px; }
     .plan-card {
-      background: linear-gradient(145deg, rgba(56, 189, 248, 0.12), rgba(99, 102, 241, 0.12));
+      background: linear-gradient(145deg, rgba(249, 115, 22, 0.10), rgba(22, 163, 74, 0.10));
       border: 1px solid var(--line);
       border-radius: 14px; padding: 14px;
     }
@@ -136,7 +136,7 @@
     .avatar {
       width: 38px; height: 38px; padding: 0; display: grid; place-items: center;
       border-radius: 50%; font-weight: 800;
-      background: linear-gradient(135deg, #38bdf8, #6366f1); color: #fff; border: 0;
+      background: linear-gradient(135deg, #f97316, #16a34a); color: #fff; border: 0;
     }
 
     .btn {
@@ -146,7 +146,7 @@
     }
     .btn:hover { filter: brightness(1.08); transform: translateY(-1px); }
     .btn.primary {
-      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      background: linear-gradient(135deg, #f97316, #ea580c);
       border-color: transparent; color: #fff;
     }
     .btn.success { background: rgba(16, 185, 129, 0.16); border-color: rgba(16, 185, 129, 0.4); color: #10b981; }
@@ -165,7 +165,7 @@
     .stat-head { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 12px; font-weight: 600; }
     .stat-icon {
       width: 32px; height: 32px; border-radius: 10px;
-      background: rgba(56, 189, 248, 0.14); color: var(--accent);
+      background: rgba(249, 115, 22, 0.14); color: var(--accent);
       display: grid; place-items: center; font-weight: 800;
     }
     .stat-num { font-size: 29px; font-weight: 800; letter-spacing: -1px; margin: 12px 0 4px; }
@@ -213,7 +213,7 @@
     /* Dropzone / File Upload Area */
     .dropzone {
       border: 2px dashed var(--accent);
-      background: rgba(56, 189, 248, 0.06);
+      background: rgba(249, 115, 22, 0.06);
       border-radius: 14px;
       padding: 28px 18px;
       text-align: center;
@@ -221,7 +221,7 @@
       cursor: pointer;
     }
     .dropzone.dragover {
-      background: rgba(56, 189, 248, 0.16);
+      background: rgba(22, 163, 74, 0.14);
       border-color: var(--accent-strong);
       transform: scale(1.01);
     }
@@ -271,7 +271,7 @@
     .video-cell { display: flex; align-items: center; gap: 9px; min-width: 170px; }
     .thumb {
       width: 38px; height: 28px; border-radius: 7px;
-      background: linear-gradient(135deg, #0ea5e9, #6366f1);
+      background: linear-gradient(135deg, #f97316, #ea580c);
       color: #fff; display: grid; place-items: center; font-size: 12px; flex: none;
     }
     .video-cell strong { font-size: 12px; display: block; word-break: break-word; }
@@ -352,6 +352,7 @@
       <button data-page="connections"><span class="ico">◎</span>Accounts</button>
       <button data-page="schedule"><span class="ico">◷</span>Schedule</button>
       <button data-page="queue"><span class="ico">▤</span>Video Queue</button>
+      <button data-page="repo"><span class="ico">📂</span>Project Files</button>
       <button data-page="settings"><span class="ico">⚙</span>Settings</button>
     </nav>
     <div class="side-bottom">
@@ -371,7 +372,7 @@
         <p class="sub" id="pageSub">आपके सोशल मीडिया ऑटोमेशन का पूरा हाल।</p>
       </div>
       <div class="top-actions">
-        <button class="btn" id="themeToggle" onclick="toggleTheme()">☀️ Light Mode</button>
+        <button class="btn" id="themeToggle" onclick="toggleTheme()">🌙 Dark Mode</button>
         <div class="date-pill" id="todayDate">आज</div>
         <div class="avatar">SP</div>
       </div>
@@ -455,6 +456,7 @@
             </div>
             <p class="hint" style="line-height:1.6">Drive कनेक्शन जोड़ने के बाद वीडियो सूची और फाइल मेटाडेटा यहाँ दिखेंगे।</p>
             <button class="btn" style="width:100%;margin-top:8px" onclick="connectInfo('Google Drive')">Connect Google Drive</button>
+            <button class="btn btn-sm" style="width:100%;margin-top:8px" onclick="showPage('repo')">📂 Open Repo Folders</button>
           </div>
         </div>
       </div>
@@ -536,6 +538,56 @@
       </div>
     </section>
 
+    <section class="page" id="repo">
+      <div class="card">
+        <div class="card-title">
+          <div>
+            <h2>GitHub Repository Folders & Files</h2>
+            <div class="hint"><code>libraryindia/social-media-automation</code> (branch: <code>main</code>)</div>
+          </div>
+          <a class="btn primary btn-sm" href="https://github.com/libraryindia/social-media-automation" target="_blank" rel="noopener noreferrer">Open Full Repo ↗</a>
+        </div>
+        <div class="platforms" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/tree/main/backend" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#f97316;">📁</div><span class="status connected">Folder</span></div>
+            <strong>backend/</strong>
+            <small>Backend API & automation scripts</small>
+            <div class="btn" style="text-align:center;">Open backend ↗</div>
+          </a>
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/tree/main/config" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#16a34a;">⚙️</div><span class="status connected">Folder</span></div>
+            <strong>config/</strong>
+            <small>Project configuration & settings</small>
+            <div class="btn" style="text-align:center;">Open config ↗</div>
+          </a>
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/tree/main/database" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#0a0a0a;">🗄️</div><span class="status connected">Folder</span></div>
+            <strong>database/</strong>
+            <small>Database schema & queries</small>
+            <div class="btn" style="text-align:center;">Open database ↗</div>
+          </a>
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/tree/main/docs" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#ea580c;">📘</div><span class="status connected">Folder</span></div>
+            <strong>docs/</strong>
+            <small>Documentation & setup guides</small>
+            <div class="btn" style="text-align:center;">Open docs ↗</div>
+          </a>
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/blob/main/README.md" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#16a34a;">📄</div><span class="status connected">File</span></div>
+            <strong>README.md</strong>
+            <small>Project overview & instructions</small>
+            <div class="btn" style="text-align:center;">View README.md ↗</div>
+          </a>
+          <a class="platform" href="https://github.com/libraryindia/social-media-automation/blob/main/index.html" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <div class="platform-top"><div class="platform-logo" style="background:#f97316;">🌐</div><span class="status connected">File</span></div>
+            <strong>index.html</strong>
+            <small>Live dashboard source code</small>
+            <div class="btn" style="text-align:center;">View index.html ↗</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="page" id="settings">
       <div class="grid layout">
         <div class="card">
@@ -586,6 +638,7 @@
     connections: ["Accounts", "अपने सोशल मीडिया अकाउंट सुरक्षित तरीके से कनेक्ट करें।"],
     schedule: ["Schedule", "पोस्टिंग के समय और स्लॉट मैनेज करें।"],
     queue: ["Video Queue", "फाइलें अपलोड करें और अपलोड की कतार देखें।"],
+    repo: ["Project Files", "GitHub repository (libraryindia/social-media-automation) के सभी folders और files पर सीधे जाएँ।"],
     settings: ["Settings", "ऑटोमेशन की प्राथमिकताएँ और नियम सेट करें।"]
   };
 
@@ -777,7 +830,7 @@
   }
 
   function loadSettings() {
-    const savedTheme = localStorage.getItem("socialpilot_theme") || "dark";
+    const savedTheme = localStorage.getItem("socialpilot_theme") || "light";
     document.documentElement.setAttribute("data-theme", savedTheme);
     $("themeToggle").textContent = savedTheme === "light" ? "🌙 Dark Mode" : "☀️ Light Mode";
 
